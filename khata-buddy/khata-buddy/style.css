@@ -212,5 +212,6 @@ button,.chp,.act,.it,a.btn{-webkit-tap-highlight-color:transparent;touch-action:
  .cb-l b{font-size:12px;font-weight:600;opacity:.8}.cb-l span{font-size:18px;font-weight:800}
  .cb-r{border:0;background:var(--p);color:#fff;font-weight:800;padding:0 22px;font-size:16px}.cb-r:after{content:" ›"}
  .mact{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.mact .btn{margin:0;padding:11px 8px;font-size:14px}
- body:has(input:focus) .bn,body:has(input:focus) .cbar,body:has(textarea:focus) .bn{display:none}
+ body:has(input:focus) .bn,body:has(textarea:focus) .bn{display:none}
+ body:has(input:focus) .cbar:not(:empty),body:has(textarea:focus) .cbar:not(:empty){bottom:calc(10px + env(safe-area-inset-bottom,0px))}
 }
