@@ -1,7 +1,7 @@
 // ===== Khata Buddy – offline support (service worker) =====
 // App ke files phone me save ho jaate hain, isliye net na ho tab bhi app khulti hai.
 // Net hone par hamesha naya version aata hai. Zarurat par neeche CACHE ka naam badal do (kb-v2, kb-v3...).
-const CACHE='kb-v1';
+const CACHE='kb-v2';
 const CORE=['./','index.html','style.css','app.js','auth.js','lang.js','pdf.js','config.js','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
