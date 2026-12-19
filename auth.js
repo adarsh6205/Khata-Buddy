@@ -144,7 +144,7 @@ function render(){
  const app=q('app');if(!app)return;
  app.innerHTML=`<div class="au"><aside class="au-side"><div class="au-brand">🤝 Khata Buddy</div><h1>${t('h1')}</h1><p>${t('sub')}</p><ul><li>${t('b1')}</li><li>${t('b2')}</li><li>${t('b3')}</li></ul></aside><main class="au-main">${langBar()}<div class="au-sheet">${SCR[screen]()}</div></main></div>`;
  if(flash){setMsg(flash.k,flash.text);flash=null}
- if(innerWidth>=800){const e=q('au-s')||q('au-e');if(e&&!e.value)e.focus();else if(q('au-p')&&screen=='login')q('au-p').focus()}}
+ if(innerWidth>=1000){const e=q('au-s')||q('au-e');if(e&&!e.value)e.focus();else if(q('au-p')&&screen=='login')q('au-p').focus()}}
 const loading=()=>{screen='loading';render()};
 
 // ----- Actions (screens) -----

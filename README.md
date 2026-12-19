@@ -24,6 +24,12 @@ Plain HTML/CSS/JS hai, koi build step nahi.
 4. Phone me app band karke dobara kholo (1-2 baar). Data nahi jaata: login wale ka data cloud me hai.
 5. Agar `config.js` me Supabase keys hain to apna `config.js` hi rakho (naye zip me wahi hai).
 
+## Naye features (is version me)
+- 🧮 Calculator bill: Bill screen par "Calculator" tab. Bina item chune seedha amount likho (jaise 50+80 = ₹130, × aur ÷ bhi), "➕ Bill me jodo" dabao, phir wahi Payment lo -> receipt -> hisaab ka flow. Items aur calculator ek hi bill me mix ho sakte hain. Calculator wali line "Saman (50+80)" naam se bill par aati hai. Keyboard par bhi chalta hai (Enter = bill me jodo).
+- 📥 Bahut saare items jaldi: Items tab -> "Template download" -> Excel/Google Sheet me Name, Rate, Stock, Category bharo -> .xlsx ya .csv upload -> Import. Category column ho to nayi category apne aap ban jaati hai. "Meri items ki file" se items ki file download karke Excel me rate badal ke wapas upload kar sakte ho.
+- Billing me shuru ke 48 items dikhte hain (kam scrolling); baaki ke liye search / category chip / "Sab dikhao".
+- Layout fix: bade screen par bill panel bahar nahi jaata; 1000px se chhote screen (phone ka "Desktop site" mode bhi) par mobile layout + neeche chipakne wala "Payment lo" bar.
+
 ## Chalane ka tareeka
 1. Zip ko extract karo, folder VS Code me kholo.
 2. "Live Server" extension se `index.html` par right-click -> Open with Live Server.
